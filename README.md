@@ -63,6 +63,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Fetch MCP](https://github.com/zcaceres/fetch-mcp) - MCP server that fetches URLs and returns them as HTML, JSON, plain text or Markdown.
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server that gives agents Firecrawl's search, scrape and crawl tools.
 - [MCP reference fetch server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Reference MCP server that fetches a web page and converts it to Markdown for a model.
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server from Microsoft that lets agents drive a browser through Playwright using the page's accessibility tree.
 
 ## Web search
 
